@@ -22,3 +22,5 @@
 
 .contact-links a.wa-icon{color:var(--lime);background:#ffffff0d}
 .contact-links a.wa-icon svg{width:30px;height:30px;fill:none}
+.contact-links a.wa-icon{display:flex!important;align-items:center;justify-content:center}
+.contact-links a.wa-icon svg{display:block;margin:0 auto}
