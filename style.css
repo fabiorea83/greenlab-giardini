@@ -19,3 +19,6 @@
 .contact-links a.wa-icon svg{width:30px;height:30px;fill:var(--lime)}
 .contact-links a.wa-icon:hover{border-color:var(--lime)}
 @media(max-width:680px){.contact-title{font-size:44px}.phone-row{gap:22px}.contact-links a.wa-icon{width:54px;height:54px}}
+
+.contact-links a.wa-icon{color:var(--lime);background:#ffffff0d}
+.contact-links a.wa-icon svg{width:30px;height:30px;fill:none}
